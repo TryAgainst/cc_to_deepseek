@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+.DS_Store
+
+# Claude Code 本地状态
+.claude/projects/
+.claude/history.jsonl
+.claude/stats-cache.json
+.claude/cache/
+
+# ccr 配置（含 Key），不要进仓库
+.claude-code-router/
